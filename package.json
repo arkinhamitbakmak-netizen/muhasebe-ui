@@ -1,0 +1,25 @@
+{
+  "name": "on-muhasebe",
+  "version": "0.26.1",
+  "description": "Ön muhasebe programı",
+  "main": "src/main.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js"
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.5"
+  },
+  "devDependencies": {
+    "resedit": "^3.1.1"
+  }
+}
